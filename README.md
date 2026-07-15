@@ -1,72 +1,55 @@
-🧾 Budget App – Python Expense Tracker
+# 🧾 Budget App — Python Expense Tracker
 
-This is a simple budget management application built using Python.
-The program allows users to manage different spending categories, track transactions, transfer money, and display a spending chart.
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
-This project helped me practice object oriented programming, data structures, and logic building in Python.
+A simple **budget management application** built with Python. It lets you manage spending categories, record deposits/withdrawals, transfer funds between categories, and visualize spending with a text-based chart.
 
-🚀 Features
+> 🎯 Built to practice **Object-Oriented Programming**, data structures, and logic building in Python.
 
-Create different budget categories (Food, Travel, etc.)
+## ✨ Features
 
-Deposit money into a category
+- Create budget categories (Food, Travel, etc.)
+- Deposit & withdraw with balance checks
+- Transfer money between categories
+- Track every transaction in a ledger
+- View formatted category summaries
+- Generate a percentage-based spending chart
 
-Withdraw money with balance checking
+## 🧠 Concepts Practiced
 
-Transfer money between categories
+`Classes & Objects` · `Lists & Dictionaries` · `Methods` · `String Formatting` · `Loops & Conditions` · `Data Processing`
 
-Track all transactions in a ledger
+## 🏗 Project Structure
 
-Display current balance of each category
+| Component | Description |
+|-----------|-------------|
+| `Category` class | Represents a budget category with a transaction ledger |
+| `deposit()` | Adds money to the category |
+| `withdraw()` | Withdraws if funds are sufficient |
+| `get_balance()` | Returns the current balance |
+| `transfer()` | Moves money to another category |
+| `check_funds()` | Validates available balance |
+| `__str__()` | Pretty-prints the category |
+| `create_spend_chart()` | Builds a percentage spend chart |
 
-Generate a percentage based spending chart
+## 💻 How to Run
 
-🧠 Concepts Used
+```bash
+# Requires Python 3.8+
+python main.py
+```
 
-Classes and Objects
-Lists and Dictionaries
-Functions and Methods
-String Formatting
-Loops and Conditions
-Data processing and calculations
+## 🎯 Learning Outcome
 
-🏗 Project Structure
-🔹 Category Class
+- Designing programs with classes
+- Managing structured data (ledger)
+- Implementing real-world logic (budget tracking)
+- Formatting console output for readability
 
-Represents a budget category.
+## 📌 Future Improvements
 
-Methods included:
-
-Method	Description
-deposit(amount, description)	Adds money to the category
-withdraw(amount, description)	Withdraws money if balance is sufficient
-get_balance()	Returns current balance
-transfer(amount, category)	Transfers money to another category
-check_funds(amount)	Checks if enough balance is available
-__str__()	Prints category details in formatted style
-
-Each category keeps a ledger that stores all transactions.
-
-💻 How to Run:
-Make sure Python is installed
-Save the code in a file, for example:
-budget_app.py
-
-
-Run the program:
-python budget_app.py
-
-🎯 Learning Outcome:
-
-Through this project, I learned how to:
-Design a program using classes
-Manage structured data
-Implement real world logic (budget tracking)
-Format output for better readability
-
-📌 Future Improvements:
-
-Add user input interface
-Store data permanently in files
-Add graphical interface
-Export spending reports
+- [ ] Interactive user input menu
+- [ ] Persist data to a file / database
+- [ ] Add a GUI
+- [ ] Export spending reports (CSV)
